@@ -1,0 +1,34 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1765893687000,
+      "tag": "0000_sticky_thunderbird",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1765894692092,
+      "tag": "0001_premium_phalanx",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1765895594648,
+      "tag": "0002_short_warbound",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1765897355438,
+      "tag": "0003_hesitant_wiccan",
+      "breakpoints": true
+    }
+  ]
+}

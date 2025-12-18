@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE IF NOT EXISTS orders (\n  id int AUTO_INCREMENT NOT NULL PRIMARY KEY,\n  ticketId int NOT NULL,\n  provider varchar(20) NOT NULL DEFAULT 'stripe',\n  providerPaymentIntentId varchar(200),\n  providerSessionId varchar(200),\n  amount int NOT NULL,\n  status enum('pending','paid','failed','refunded') NOT NULL DEFAULT 'pending',\n  paidAt bigint,\n  refundedAt bigint,\n  createdAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  updatedAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user WJcjGnpTjioCN3o.root --database 5z2qsGRKNzXeE9iVrW2mw4 --execute CREATE TABLE IF NOT EXISTS orders (\n  id int AUTO_INCREMENT NOT NULL PRIMARY KEY,\n  ticketId int NOT NULL,\n  provider varchar(20) NOT NULL DEFAULT 'stripe',\n  providerPaymentIntentId varchar(200),\n  providerSessionId varchar(200),\n  amount int NOT NULL,\n  status enum('pending','paid','failed','refunded') NOT NULL DEFAULT 'pending',\n  paidAt bigint,\n  refundedAt bigint,\n  createdAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  updatedAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP\n);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1556
+}

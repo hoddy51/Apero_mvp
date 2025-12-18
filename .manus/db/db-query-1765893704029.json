@@ -1,0 +1,9 @@
+{
+  "query": "ALTER TABLE users \nADD COLUMN displayName varchar(100) AFTER name,\nADD COLUMN phone varchar(20) AFTER email,\nMODIFY COLUMN role enum('participant','host','admin','user') NOT NULL DEFAULT 'participant';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user WJcjGnpTjioCN3o.root --database 5z2qsGRKNzXeE9iVrW2mw4 --execute ALTER TABLE users \nADD COLUMN displayName varchar(100) AFTER name,\nADD COLUMN phone varchar(20) AFTER email,\nMODIFY COLUMN role enum('participant','host','admin','user') NOT NULL DEFAULT 'participant';",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 2586
+}

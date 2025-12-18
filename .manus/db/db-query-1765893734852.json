@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE IF NOT EXISTS events (\n  id int AUTO_INCREMENT NOT NULL PRIMARY KEY,\n  hostUserId int NOT NULL,\n  title varchar(200) NOT NULL,\n  description text,\n  category varchar(50),\n  startsAt bigint NOT NULL,\n  endsAt bigint NOT NULL,\n  locationName varchar(200),\n  locationUrl text,\n  capacity int NOT NULL,\n  pricePrepaid int NOT NULL,\n  priceOnsite int NOT NULL,\n  onsitePaymentMethods text,\n  cancelPolicyTemplateId int,\n  cancelPolicyText text,\n  rulesText text,\n  visibility enum('public','unlisted') NOT NULL DEFAULT 'public',\n  status enum('draft','published','canceled') NOT NULL DEFAULT 'draft',\n  imageUrl text,\n  createdAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  updatedAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user WJcjGnpTjioCN3o.root --database 5z2qsGRKNzXeE9iVrW2mw4 --execute CREATE TABLE IF NOT EXISTS events (\n  id int AUTO_INCREMENT NOT NULL PRIMARY KEY,\n  hostUserId int NOT NULL,\n  title varchar(200) NOT NULL,\n  description text,\n  category varchar(50),\n  startsAt bigint NOT NULL,\n  endsAt bigint NOT NULL,\n  locationName varchar(200),\n  locationUrl text,\n  capacity int NOT NULL,\n  pricePrepaid int NOT NULL,\n  priceOnsite int NOT NULL,\n  onsitePaymentMethods text,\n  cancelPolicyTemplateId int,\n  cancelPolicyText text,\n  rulesText text,\n  visibility enum('public','unlisted') NOT NULL DEFAULT 'public',\n  status enum('draft','published','canceled') NOT NULL DEFAULT 'draft',\n  imageUrl text,\n  createdAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,\n  updatedAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP\n);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1539
+}

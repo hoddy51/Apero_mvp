@@ -1,0 +1,9 @@
+{
+  "query": "CREATE TABLE IF NOT EXISTS onsite_payments (\n  id int AUTO_INCREMENT NOT NULL PRIMARY KEY,\n  ticketId int NOT NULL,\n  method varchar(20) NOT NULL,\n  amount int NOT NULL,\n  paidAt bigint NOT NULL,\n  recordedBy int NOT NULL,\n  createdAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP\n);",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user WJcjGnpTjioCN3o.root --database 5z2qsGRKNzXeE9iVrW2mw4 --execute CREATE TABLE IF NOT EXISTS onsite_payments (\n  id int AUTO_INCREMENT NOT NULL PRIMARY KEY,\n  ticketId int NOT NULL,\n  method varchar(20) NOT NULL,\n  amount int NOT NULL,\n  paidAt bigint NOT NULL,\n  recordedBy int NOT NULL,\n  createdAt timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP\n);",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 1493
+}

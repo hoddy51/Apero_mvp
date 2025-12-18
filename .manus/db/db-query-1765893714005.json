@@ -1,0 +1,37 @@
+{
+  "query": "SHOW TABLES;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway02.us-east-1.prod.aws.tidbcloud.com --port 4000 --user WJcjGnpTjioCN3o.root --database 5z2qsGRKNzXeE9iVrW2mw4 --execute SHOW TABLES;",
+  "rows": [
+    {
+      "Tables_in_5z2qsGRKNzXeE9iVrW2mw4": "__drizzle_migrations"
+    },
+    {
+      "Tables_in_5z2qsGRKNzXeE9iVrW2mw4": "consents"
+    },
+    {
+      "Tables_in_5z2qsGRKNzXeE9iVrW2mw4": "events"
+    },
+    {
+      "Tables_in_5z2qsGRKNzXeE9iVrW2mw4": "line_accounts"
+    },
+    {
+      "Tables_in_5z2qsGRKNzXeE9iVrW2mw4": "line_notifications"
+    },
+    {
+      "Tables_in_5z2qsGRKNzXeE9iVrW2mw4": "onsite_payments"
+    },
+    {
+      "Tables_in_5z2qsGRKNzXeE9iVrW2mw4": "orders"
+    },
+    {
+      "Tables_in_5z2qsGRKNzXeE9iVrW2mw4": "tickets"
+    },
+    {
+      "Tables_in_5z2qsGRKNzXeE9iVrW2mw4": "users"
+    }
+  ],
+  "messages": [],
+  "stdout": "Tables_in_5z2qsGRKNzXeE9iVrW2mw4\n__drizzle_migrations\nconsents\nevents\nline_accounts\nline_notifications\nonsite_payments\norders\ntickets\nusers\n",
+  "stderr": "",
+  "execution_time_ms": 1508
+}
